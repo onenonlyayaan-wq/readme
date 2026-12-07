@@ -9,7 +9,7 @@ Data Analyst |Business Analyst|Data Scientist | Generative AI Engineer | Agentic
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00C4FF\&center=true\&vCenter=true\&height=60\&width=1000\&lines=Data+Scientist;Generative+AI+Engineer;LLM+Application+Developer;RAG+%7C+LangChain+%7C+LangGraph;Machine+Learning+%7C+Deep+Learning;Agentic+AI+Builder;MLOps+%7C+LLMOps)](https://git.io/typing-svg)
 
 <p align="center">
-<a href="mailto:ayubsheikh7511@gmail.com">
+<a href="ayaannahmed11@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
